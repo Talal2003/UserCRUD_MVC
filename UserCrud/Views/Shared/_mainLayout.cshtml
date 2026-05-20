@@ -1,0 +1,20 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <partial name ="Head" />
+</head>
+<body>
+    <partial name="Navbar" />
+
+    <div class="container">
+        <h1>@RenderSection("MainHeading", false)</h1>
+        @RenderBody()
+    </div>
+
+    <partial name = "Footer" />
+
+    <partial name="Scripts" />
+    <partial name="_ValidationScriptsPartial" />
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
